@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stok Bahan Ajar - SITTA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">SITTA UT</div>
+        <nav class="main-nav">
+            <a href="dashboard.html">Beranda</a>
+            <a href="stok.html" class="active">Stok Bahan Ajar</a>
+            <a href="tracking.html">Lacak Pengiriman</a>
+            <a href="#" id="btnLogout">Keluar</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Informasi Stok Bahan Ajar</h1>
+        <p>Berikut adalah daftar ketersediaan buku dan materi bahan ajar terkini.</p>
+
+        <div id="stokContainer" class="stok-grid">
+            <!-- Cards will be generated here by JavaScript -->
+        </div>
+
+        <hr style="border: 1px solid var(--border-color); margin: 3rem 0;">
+
+        <div class="add-stok-section neo-box">
+            <h2 style="color: var(--accent-primary);">Tambah Stok Baru (Simulasi)</h2>
+            <p>Fitur penambahan data bahan ajar dinamis (DOM manipulation, data hilang saat reload).</p>
+            
+            <form id="addStokForm">
+                <div class="form-group">
+                    <label for="inputKode">Kode Barang</label>
+                    <input type="text" id="inputKode" class="neo-input" placeholder="Contoh: HKUM4201" required>
+                </div>
+                <div class="form-group">
+                    <label for="inputNama">Nama Bahan Ajar</label>
+                    <input type="text" id="inputNama" class="neo-input" placeholder="Contoh: Pengantar Ilmu Hukum" required>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                    <div class="form-group">
+                        <label for="inputEdisi">Edisi</label>
+                        <input type="number" id="inputEdisi" class="neo-input" placeholder="Contoh: 1" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="inputStok">Jumlah Stok</label>
+                        <input type="number" id="inputStok" class="neo-input" placeholder="Contoh: 150" required>
+                    </div>
+                </div>
+                <button type="submit" class="neo-button" style="width: 100%; margin-top: 1rem;">Tambah ke Daftar</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Data Dummy & Script -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

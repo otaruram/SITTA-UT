@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - SITTA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">SITTA UT</div>
+        <nav class="main-nav">
+            <a href="dashboard.html" class="active">Beranda</a>
+            <a href="stok.html">Stok Bahan Ajar</a>
+            <a href="tracking.html">Lacak Pengiriman</a>
+            <a href="#" id="btnLogout">Keluar</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="dashboard-header">
+            <h1 id="greetingMessage" class="greeting-text">Selamat Datang</h1>
+            <p>Sistem Informasi Pemesanan Bahan Ajar Universitas Terbuka</p>
+        </div>
+
+        <div class="dashboard-cards">
+            <a href="stok.html" style="text-decoration: none; color: inherit;">
+                <div class="neo-box dashboard-card">
+                    <h2>📦 Stok Bahan Ajar</h2>
+                    <p>Lihat ketersediaan modul dan materi cetak terbaru.</p>
+                </div>
+            </a>
+            
+            <a href="tracking.html" style="text-decoration: none; color: inherit;">
+                <div class="neo-box dashboard-card">
+                    <h2>🚚 Lacak Pengiriman</h2>
+                    <p>Pantau status pengiriman modul bahan ajar Anda saat ini.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

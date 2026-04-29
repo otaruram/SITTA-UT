@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman - SITTA</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">SITTA UT</div>
+        <nav class="main-nav">
+            <a href="dashboard.html">Beranda</a>
+            <a href="stok.html">Stok Bahan Ajar</a>
+            <a href="tracking.html" class="active">Lacak Pengiriman</a>
+            <a href="#" id="btnLogout">Keluar</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Lacak Pengiriman</h1>
+        <p>Masukkan Nomor Delivery Order (DO) Anda untuk memantau status pengiriman.</p>
+
+        <form id="trackingForm" class="tracking-search">
+            <input type="text" id="noDO" class="neo-input" style="margin-bottom: 0;" placeholder="Contoh: 2023001234" required>
+            <button type="submit" class="neo-button">Cari Resi</button>
+        </form>
+
+        <div id="trackingResult" class="tracking-result-box">
+            <div class="tracking-info">
+                <div>
+                    <h3 style="color: var(--accent-tertiary); margin-bottom: 0.5rem;">Informasi Penerima</h3>
+                    <p style="margin-bottom: 0.2rem;"><strong>Nama:</strong> <span id="resNama">-</span></p>
+                    <p style="margin-bottom: 0.2rem;"><strong>No. DO:</strong> <span id="resNoDO">-</span></p>
+                    <p style="margin-bottom: 0;"><strong>Paket:</strong> <span id="resPaket">-</span></p>
+                </div>
+                <div>
+                    <h3 style="color: var(--accent-tertiary); margin-bottom: 0.5rem;">Informasi Ekspedisi</h3>
+                    <p style="margin-bottom: 0.2rem;"><strong>Ekspedisi:</strong> <span id="resEkspedisi">-</span></p>
+                    <p style="margin-bottom: 0.2rem;"><strong>Tgl Kirim:</strong> <span id="resTgl">-</span></p>
+                    <p style="margin-bottom: 0;"><strong>Status:</strong> <span id="resStatus" style="color: var(--accent-primary); font-weight: bold;">-</span></p>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin: 3rem 0 2rem 0;">Riwayat Perjalanan</h2>
+            <div class="timeline" id="timelineContainer">
+                <!-- Timeline items will be generated here by JavaScript -->
+            </div>
+        </div>
+        
+        <div id="trackingError" style="display: none; text-align: center; margin-top: 2rem;">
+            <div class="neo-box" style="background-color: var(--accent-secondary); color: white; display: inline-block;">
+                <h3 style="margin-bottom: 0; color: white;">Data Tidak Ditemukan</h3>
+                <p style="margin-bottom: 0; margin-top: 0.5rem;">Nomor DO yang Anda masukkan salah atau tidak terdaftar.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Data Dummy & Script -->
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
