@@ -1,4 +1,4 @@
-# 🎓 SITTA - Sistem Informasi Pemesanan Bahan Ajar
+# 🎓 SITTA-UT - Sistem Informasi Pemesanan Bahan Ajar
 
 **SITTA (Sistem Informasi Pemesanan Bahan Ajar)** adalah prototipe aplikasi Front-End berbasis web yang dirancang untuk memenuhi **Tugas Praktik 1 Mata Kuliah STSI4209 (Universitas Terbuka)**. Aplikasi ini mensimulasikan antarmuka manajemen pemesanan bahan ajar dari proses masuk (login) hingga pelacakan resi secara dinamis tanpa menggunakan *Back-End* nyata.
 
